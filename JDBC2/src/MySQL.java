@@ -5,7 +5,7 @@ public class MySQL {
     public static void main(String[] args) {
         String url = "jdbc:mysql://127.0.0.1:3306/login_schema";
         String username = "root";
-        String password = "Shk586724@";
+        String password = "1234567890";
 
         // The SQL query from your image, using '?' as placeholders
         String sql = "INSERT INTO student (studentid, name, pass) VALUES (?, ?, ?)";

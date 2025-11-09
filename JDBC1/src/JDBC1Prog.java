@@ -9,7 +9,7 @@ public class JDBC1Prog {
         // Database credentials
         String url = "jdbc:mysql://127.0.0.1:3306/login_schema";
         String user = "root";
-        String password = "Shk586724@";
+        String password = "123456789";
 
         try {
             // Connect to database
