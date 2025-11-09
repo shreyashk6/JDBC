@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="108af47b-2e9e-4880-910b-05f500892aee" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.vs/ProjectSettings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VS-Studio/CopilotIndices/17.13.441.19478/CodeChunks.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VS-Studio/CopilotIndices/17.13.441.19478/SemanticSymbols.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VS-Studio/FileContentIndex/4c01ddcf-978d-45cd-b0f6-c8ec5649a340.vsidx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VS-Studio/v17/.wsuo" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VS-Studio/v17/Browse.VC.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VS-Studio/v17/DocumentLayout.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/VSWorkspaceState.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.vs/slnx.sqlite" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.bin/catMe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.bin/catMe.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.bin/catMe.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.bin/window-size" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.bin/window-size.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.bin/window-size.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/.package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/ansi-regex/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/ansi-regex/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/ansi-regex/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/ansi-regex/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/camelcase/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/camelcase/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/camelcase/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/camelcase/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/.npmignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/.travis.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/cats.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/cmd.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cat-me/test.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cliui/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cliui/LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cliui/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cliui/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/cliui/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/code-point-at/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/code-point-at/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/code-point-at/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/code-point-at/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/decamelize/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/decamelize/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/decamelize/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/decamelize/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/invert-kv/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/invert-kv/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/invert-kv/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/is-fullwidth-code-point/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/is-fullwidth-code-point/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/is-fullwidth-code-point/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/is-fullwidth-code-point/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/lcid/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/lcid/lcid.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/lcid/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/lcid/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/lcid/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/number-is-nan/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/number-is-nan/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/number-is-nan/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/number-is-nan/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/os-locale/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/os-locale/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/os-locale/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/os-locale/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/string-width/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/string-width/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/string-width/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/string-width/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/strip-ansi/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/strip-ansi/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/strip-ansi/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/strip-ansi/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/window-size/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/window-size/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/window-size/cli.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/window-size/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/window-size/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/wrap-ansi/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/wrap-ansi/license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/wrap-ansi/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/wrap-ansi/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/y18n/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/y18n/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/y18n/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/y18n/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/y18n/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/completion.sh.hbs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/lib/completion.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/lib/parser.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/lib/tokenize-arg-string.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/lib/usage.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/lib/validation.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/de.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/en.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/es.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/fr.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/id.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/ja.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/ko.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/nb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/pirate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/pl.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/pt.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/pt_BR.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/tr.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/locales/zh.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/node_modules/yargs/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Backend-Projects/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../C++/test.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../CSharp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/DOTNET/CopilotIndices/17.13.441.19478/CodeChunks.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/DOTNET/CopilotIndices/17.13.441.19478/SemanticSymbols.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/DOTNET/FileContentIndex/387e1500-5444-4a51-876a-18550dd8d9f5.vsidx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/DOTNET/v17/.wsuo" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/DOTNET/v17/DocumentLayout.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/ProjectSettings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/VSWorkspaceState.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/.vs/slnx.sqlite" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/C#/FileContentIndex/296c01b0-0fc4-436e-be5d-a611cf8c9c0c.vsidx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/C#/FileContentIndex/ac7c16e5-f033-41cd-bd2e-9d814d354b3d.vsidx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/C#/v17/.wsuo" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/C#/v17/DocumentLayout.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/ProjectSettings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/VSWorkspaceState.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/C#/.vs/slnx.sqlite" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../DOTNET/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JS" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../inti/class829/class829.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/v.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="35FCviGBvisNpZFcCGxieJvUYdd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/shrey/Desktop/VS-Studio/JDBC-Learning"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="108af47b-2e9e-4880-910b-05f500892aee" name="Changes" comment="" />
+      <created>1762696666348</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762696666348</updated>
+    </task>
+    <servers />
+  </component>
+</project>
